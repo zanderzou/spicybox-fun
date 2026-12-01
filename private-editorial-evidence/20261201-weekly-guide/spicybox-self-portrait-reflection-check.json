@@ -1,0 +1,38 @@
+{
+  "domain": "spicybox.fun",
+  "slug": "spicybox-self-portrait-reflection-check",
+  "order": 13,
+  "releaseAt": "2027-01-02T05:07:00.000Z",
+  "reviewedAt": "2026-12-01T09:06:17.282Z",
+  "contentSha256": "120d79f284adef4b266f322068d3234e414564ad3ca58d5f990f05a1171f56d0",
+  "readerTask": "Check who appears in the background, glass and small reflections of your self-portrait before deciding whether to use it.",
+  "sources": [
+    {
+      "url": "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf",
+      "note": "The terms require an eligible adult to be the only person depicted in each uploaded image and exclude other people's pictures.",
+      "checkedAt": "2026-12-01",
+      "name": "spicy-box.com — SpicyBoxTermsofUse 2026 11.pdf"
+    }
+  ],
+  "articleReview": {
+    "domain": "spicybox.fun",
+    "slug": "spicybox-self-portrait-reflection-check",
+    "guideSha256": "1ba80c8fb08250bc15646d6b36a6b3b474ac1640f4c027c729c4504debbaf803",
+    "notes": "The retake and lift-mirror examples address other people in reflections before any upload. The November terms directly support the own-image condition.",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 5
+    }
+  },
+  "illustration": {
+    "alt": "An adult poses beside a softly lit window with a phone on a tripod and an uncluttered background.",
+    "sha256": "22ea910af797b51f354ce44c0642c8db10e4d70c648b18efe9992b62922f4c56",
+    "path": "public/assets/editorial-spicybox-self-portrait-light-and-edges.webp",
+    "review": "Plain indoor self-portrait is a concrete example of a simpler retake.",
+    "source": "Existing site-owned illustration at /assets/editorial-spicybox-self-portrait-light-and-edges.webp",
+    "checkedAt": "2026-12-01T09:06:09.286Z"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

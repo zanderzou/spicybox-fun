@@ -848,6 +848,46 @@
       ],
       "observations": [],
       "certificateDigest": "87e17f32101ef18f9cbbb4acc65260b7734a84570403b1fc9d2a2932b2f7f633"
+    },
+    "spicybox-self-portrait-reflection-check": {
+      "schemaVersion": 1,
+      "domain": "spicybox.fun",
+      "slug": "spicybox-self-portrait-reflection-check",
+      "order": 13,
+      "releaseAt": "2027-01-02T05:07:00.000Z",
+      "activationAt": "2027-01-02T05:07:00.000Z",
+      "contentSha256": "120d79f284adef4b266f322068d3234e414564ad3ca58d5f990f05a1171f56d0",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:06:17.282Z",
+      "factsCheckedAt": "2026-12-01T09:06:17.282Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "spicy-box.com — SpicyBoxTermsofUse 2026 11.pdf",
+          "url": "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/spicybox-self-portrait-reflection-check.json",
+              "sha256": "2f5778c09e5c3abc82a7144dccf72e2de8a7beb82fb5f05bbcf7e58b1a9c412d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "27520288b46d9e611348141ae21cb321729b321da4c09383b1358d772ca1988a"
     }
   },
   "activationReceipts": {

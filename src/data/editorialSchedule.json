@@ -338,6 +338,27 @@
           "https://www.adobe.com/express/feature/video/compress/mp4"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "spicybox-self-portrait-reflection-check",
+      "title": "Check Mirrors and Reflections Before Using a SpicyBox Self-Portrait",
+      "readerQuestion": "Check Mirrors and Reflections Before Using a SpicyBox Self-Portrait",
+      "releaseAt": "2027-01-02T05:07:00.000Z",
+      "notBefore": "2027-01-02T05:07:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "120d79f284adef4b266f322068d3234e414564ad3ca58d5f990f05a1171f56d0",
+      "wordCount": 252,
+      "editorialIntent": "Check who appears in the background, glass and small reflections of your self-portrait before deciding whether to use it.",
+      "sources": [
+        [
+          "spicy-box.com — SpicyBoxTermsofUse 2026 11.pdf",
+          "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
