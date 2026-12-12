@@ -359,6 +359,31 @@
           "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "spicybox-self-portrait-orientation-check",
+      "title": "Fix a Sideways Self-Portrait Before a SpicyBox Upload",
+      "readerQuestion": "How can I verify that my own SpicyBox self-portrait will start from an upright file?",
+      "releaseAt": "2027-01-09T05:07:00.000Z",
+      "notBefore": "2027-01-09T05:07:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "49e4a8ef657430a32409a56a524e121951a23c1cc1bead7028379ed35fedfefa",
+      "wordCount": 1027,
+      "editorialIntent": "Check EXIF orientation, save an upright copy of your own photo, and reopen the exact file to catch a sideways frame before a SpicyBox upload.",
+      "sources": [
+        [
+          "SpicyBox Terms of Use, sections 2 and 4.1",
+          "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf"
+        ],
+        [
+          "ImageMagick command-line options, auto-orient",
+          "https://imagemagick.org/command-line-options/#auto-orient"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

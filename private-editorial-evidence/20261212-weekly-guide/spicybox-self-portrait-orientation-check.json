@@ -1,0 +1,41 @@
+{
+  "domain": "spicybox.fun",
+  "slug": "spicybox-self-portrait-orientation-check",
+  "reviewedAt": "2026-12-12T02:54:32.734Z",
+  "releaseAt": "2027-01-09T05:07:00.000Z",
+  "contentSha256": "49e4a8ef657430a32409a56a524e121951a23c1cc1bead7028379ed35fedfefa",
+  "bodyWords": 1027,
+  "sources": [
+    {
+      "name": "SpicyBox Terms of Use, sections 2 and 4.1",
+      "url": "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Adult eligibility, self-image and rights requirements. The guide does not assume how SpicyBox interprets EXIF."
+    },
+    {
+      "name": "ImageMagick command-line options, auto-orient",
+      "url": "https://imagemagick.org/command-line-options/#auto-orient",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Auto-orient applies the embedded orientation and resets the signal, and needs intact EXIF to make the automatic correction."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "intent": 5,
+    "facts": 4,
+    "value": 5,
+    "illustration": 4,
+    "readability": 4,
+    "readyForIntegration": 4,
+    "notes": "The article distinguishes rotation, tilt, and flip, and has a detailed offline workflow with a same-file comparison. Diagram uses a schematic portrait and no actual likeness. Documents current source limits. No account action or product test. Site build and responsive page QA remain pending.",
+    "wordCount": 1027
+  },
+  "readerTask": "How can I verify that my own SpicyBox self-portrait will start from an upright file?",
+  "illustration": {
+    "path": "public/assets/editorial-spicybox-self-portrait-orientation-check.webp",
+    "sha256": "9af0e6e817d5b0b83a605e1784aa19cfadfc54589941f48de5ca31954e6c6cbd",
+    "alt": "Diagram of a sideways stored frame with an orientation instruction and an upright copy with the turn applied to the image.",
+    "originalSha256": "85c1b603cc3d2369a2a62bdfb2714ba514c061ae05e8a273bd8894fd9dd6782d"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

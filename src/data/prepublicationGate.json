@@ -888,6 +888,60 @@
       ],
       "observations": [],
       "certificateDigest": "27520288b46d9e611348141ae21cb321729b321da4c09383b1358d772ca1988a"
+    },
+    "spicybox-self-portrait-orientation-check": {
+      "schemaVersion": 1,
+      "domain": "spicybox.fun",
+      "slug": "spicybox-self-portrait-orientation-check",
+      "order": 14,
+      "releaseAt": "2027-01-09T05:07:00.000Z",
+      "activationAt": "2027-01-09T05:07:00.000Z",
+      "contentSha256": "49e4a8ef657430a32409a56a524e121951a23c1cc1bead7028379ed35fedfefa",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T02:54:32.734Z",
+      "factsCheckedAt": "2026-12-12T02:54:32.734Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "SpicyBox Terms of Use, sections 2 and 4.1",
+          "url": "https://spicy-box.com/assets/files/sb/SpicyBoxTermsofUse-2026-11.pdf",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Adult eligibility, self-image and rights requirements. The guide does not assume how SpicyBox interprets EXIF.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/spicybox-self-portrait-orientation-check.json",
+              "sha256": "5681e7d093def30ddf5b74cf6db4bc801e5a5163933c1620d6dfec6c2a64a62a"
+            }
+          ]
+        },
+        {
+          "name": "ImageMagick command-line options, auto-orient",
+          "url": "https://imagemagick.org/command-line-options/#auto-orient",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Auto-orient applies the embedded orientation and resets the signal, and needs intact EXIF to make the automatic correction.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/spicybox-self-portrait-orientation-check.json",
+              "sha256": "5681e7d093def30ddf5b74cf6db4bc801e5a5163933c1620d6dfec6c2a64a62a"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "4f4fb0042251fe1869b9a29d1c23233c9ccae027fb991267e36fcfcd7e04fbd0"
     }
   },
   "activationReceipts": {
