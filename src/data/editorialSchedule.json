@@ -384,6 +384,31 @@
           "https://imagemagick.org/command-line-options/#auto-orient"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "spicybox-self-portrait-window-light",
+      "title": "Fix a Backlit Self-Portrait Before Using It in SpicyBox",
+      "readerQuestion": "How do I fix a bright window and a dark face in my own SpicyBox source photo?",
+      "releaseAt": "2027-01-16T05:07:00.000Z",
+      "notBefore": "2027-01-16T05:07:00.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "1975345312d53fca8e41647dfe35f0a82090dc37d383bd9836eb422db8e0ed47",
+      "wordCount": 1092,
+      "editorialIntent": "Use a three-photo window light test to keep facial detail, prevent a bright background from taking over and choose a source photo on your phone.",
+      "sources": [
+        [
+          "ImageMagick | Command-line Options",
+          "https://imagemagick.org/script/command-line-options.php"
+        ],
+        [
+          "Image file type and format guide - Media | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

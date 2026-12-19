@@ -1,0 +1,35 @@
+{
+  "domain": "spicybox.fun",
+  "slug": "spicybox-self-portrait-window-light",
+  "reviewedAt": "2026-12-19T15:24:51.671Z",
+  "releaseAt": "2027-01-16T05:07:00.000Z",
+  "contentSha256": "1975345312d53fca8e41647dfe35f0a82090dc37d383bd9836eb422db8e0ed47",
+  "bodyWords": 1092,
+  "sources": [
+    {
+      "name": "ImageMagick | Command-line Options",
+      "url": "https://imagemagick.org/script/command-line-options.php",
+      "checkedAt": "2026-12-19T15:15:04.121Z",
+      "supports": "ImageMagick documents local histogram and grayscale operations for optional tonal inspection."
+    },
+    {
+      "name": "Image file type and format guide - Media | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types",
+      "checkedAt": "2026-12-19T15:15:17.313Z",
+      "supports": "MDN describes JPEG compression and file formats. This supports preserving the original between editing passes."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "An own-photo comparison with a proposed contact sheet. No claims about a generation result or camera defaults.",
+    "wordCount": 1092
+  },
+  "readerTask": "How do I fix a bright window and a dark face in my own SpicyBox source photo?",
+  "illustration": {
+    "path": "public/assets/editorial-spicybox-self-portrait-window-light.webp",
+    "sha256": "6d1426af86cd66058cd2b1551c3f24c73ac97e99e564fd115e29e90d21de2789",
+    "alt": "Three camera arrangements compare the background, the two sides of the face and fine detail.",
+    "originalSha256": "55005b240d32f72a0200ffa38d561a7b85e9f77b91a689404e28570b74aae33a"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

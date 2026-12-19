@@ -942,6 +942,60 @@
       ],
       "observations": [],
       "certificateDigest": "4f4fb0042251fe1869b9a29d1c23233c9ccae027fb991267e36fcfcd7e04fbd0"
+    },
+    "spicybox-self-portrait-window-light": {
+      "schemaVersion": 1,
+      "domain": "spicybox.fun",
+      "slug": "spicybox-self-portrait-window-light",
+      "order": 15,
+      "releaseAt": "2027-01-16T05:07:00.000Z",
+      "activationAt": "2027-01-16T05:07:00.000Z",
+      "contentSha256": "1975345312d53fca8e41647dfe35f0a82090dc37d383bd9836eb422db8e0ed47",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:24:51.671Z",
+      "factsCheckedAt": "2026-12-19T15:24:51.671Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "ImageMagick | Command-line Options",
+          "url": "https://imagemagick.org/script/command-line-options.php",
+          "checkedAt": "2026-12-19T15:15:04.121Z",
+          "supports": "ImageMagick documents local histogram and grayscale operations for optional tonal inspection.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/spicybox-self-portrait-window-light.json",
+              "sha256": "67e87ce234fd37cff8907d0bfd843ec1ffbcddb57a6a28c390cd6ed93c102fd0"
+            }
+          ]
+        },
+        {
+          "name": "Image file type and format guide - Media | MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types",
+          "checkedAt": "2026-12-19T15:15:17.313Z",
+          "supports": "MDN describes JPEG compression and file formats. This supports preserving the original between editing passes.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/spicybox-self-portrait-window-light.json",
+              "sha256": "67e87ce234fd37cff8907d0bfd843ec1ffbcddb57a6a28c390cd6ed93c102fd0"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "c88ecd7432e8cc33e7c0928ee4510f9775068b359b9838b5f78066e695876ecc"
     }
   },
   "activationReceipts": {
