@@ -215,7 +215,7 @@ export const home: Record<Locale, SpicyHomeCopy> = {
       heading: "Calcula el coste por clip aprovechable",
       paragraphs: [
         "Las condiciones de SpicyBox restringen ampliamente la devolución de créditos usados cuando el resultado no satisface, sin perjuicio de la ley aplicable. La prueba gratuita o la tarifa inicial dicen poco si hacen falta varios intentos. Verifica el precio y las condiciones vigentes en el momento de contratar.",
-        "Si decides probar con una foto propia no sensible, compara dos movimientos sencillos y anota intentos, tiempo, saldo gastado y clips que conservarías. Es un método propuesto al lector, no una clasificación basada en pruebas propias que esta web no ha realizado."
+        "Si decides probar con una foto propia no sensible, compara dos movimientos sencillos y anota intentos, tiempo, saldo gastado y clips que conservarías. Por ejemplo, si gastas 60 créditos en cuatro intentos y te quedas con dos vídeos, cada uno te sale por 30 créditos. Es un método propuesto al lector, no una clasificación basada en pruebas propias que esta web no ha realizado."
       ]
     },
     privacy: {
